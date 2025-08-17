@@ -30,7 +30,7 @@ public class login extends JFrame implements ActionListener{
 	
 //	non-param constructor
 	public login() {
-		setTitle("Bank Managment System");
+		setTitle("Bank Managment Systems");
 //		To disable the layout of frame
 		setLayout(null);
 		
