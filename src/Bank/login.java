@@ -9,14 +9,16 @@ import javax.swing.JPasswordField;
 import java.awt.event.*;
 
 
+
+
 import javax.swing.JTextField;
 public class login extends JFrame implements ActionListener{
 //	instance variable
-	JLabel l1,l2,l3;
-	JTextField tf1;
-	JPasswordField pf2;
+	JLabel lblwelcome,lblcardnumber,lblpinnumber;
+	JTextField tfCardNumber;
+	JPasswordField pfPinNumber;
 	JButton btnlogin,btnclear,btnsignup;
-	
+		
 	
 	
 	
@@ -37,34 +39,34 @@ public class login extends JFrame implements ActionListener{
 		
 		
 		
-		l1=new JLabel("Welcome to Bank System");
-		l1.setFont(new Font("Arial",Font.BOLD,35));
-		l1.setBounds(200,40,530,40);
-		add(l1);
+		lblwelcome=new JLabel("Welcome to Bank System");
+		lblwelcome.setFont(new Font("Arial",Font.BOLD,35));
+		lblwelcome.setBounds(200,40,530,40);
+		add(lblwelcome);
 		
 //		for label 2
-		l2=new JLabel("Enter Card No: ");
-		l2.setFont(new Font("Tahuma",Font.BOLD,25));
-		l2.setBounds(120,150,400,30);
-		add(l2);
+		lblcardnumber=new JLabel("Enter Card No: ");
+		lblcardnumber.setFont(new Font("Tahuma",Font.BOLD,25));
+		lblcardnumber.setBounds(120,150,400,30);
+		add(lblcardnumber);
 		
 //		text field for card no
-		tf1=new JTextField(20);
-		tf1.setBounds(350,150,230,30);
-		tf1.setFont(new Font("Tahoma",Font.BOLD,15));
-		add(tf1);
+		tfCardNumber=new JTextField(20);
+		tfCardNumber.setBounds(350,150,230,30);
+		tfCardNumber.setFont(new Font("Tahoma",Font.BOLD,15));
+		add(tfCardNumber);
 		
 		
 //		for label 3 
-		l3=new JLabel("Enter pin No: ");
-		l3.setFont(new Font("Tahoma",Font.BOLD,25));
-		l3.setBounds(120,250,400,30);
-		add(l3);
+		lblpinnumber=new JLabel("Enter pin No: ");
+		lblpinnumber.setFont(new Font("Tahoma",Font.BOLD,25));
+		lblpinnumber.setBounds(120,250,400,30);
+		add(lblpinnumber);
 		// password field for pin no
-		pf2 = new JPasswordField(20);
-		pf2.setBounds(350,250,230,30);
-		pf2.setFont(new Font("Tahoma",Font.BOLD,15));
-		add(pf2);
+		pfPinNumber= new JPasswordField(20);
+		pfPinNumber.setBounds(350,250,230,30);
+		pfPinNumber.setFont(new Font("Tahoma",Font.BOLD,15));
+		add(pfPinNumber);
 		
 		
 		
@@ -166,8 +168,8 @@ public class login extends JFrame implements ActionListener{
 			}
 			else if(ae.getSource()==btnclear) {
 //				this is for clear purpose
-				tf1.setText("");
-				pf2.setText("");
+				tfCardNumber.setText("");
+				pfPinNumberx.setText("");
 				
 			}
 			else if(ae.getSource()==btnsignup) {
