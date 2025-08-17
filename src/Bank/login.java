@@ -169,7 +169,7 @@ public class login extends JFrame implements ActionListener{
 			else if(ae.getSource()==btnclear) {
 //				this is for clear purpose
 				tfCardNumber.setText("");
-				pfPinNumberx.setText("");
+				pfPinNumber.setText("");
 				
 			}
 			else if(ae.getSource()==btnsignup) {
